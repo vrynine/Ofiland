@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>OfiLand | Aprende tecnología de forma amable</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@700&family=Quicksand:wght@500&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+    font-family:'Nunito', sans-serif;
+    background:#FFFFFF;
+    color:#555;
+}
+
+
+/* HEADER */
+
+header{
+    background:#F9D7E7;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+
+.logo{
+    font-family:'Poppins';
+    font-size:30px;
+    color:#9b6bc9;
+}
+
+
+nav a{
+    text-decoration:none;
+    margin:0 10px;
+    color:#555;
+    font-weight:bold;
+}
+
+
+nav a:hover{
+    color:#c77da8;
+}
+
+
+/* HERO */
+
+
+.hero{
+    min-height:90vh;
+    padding:60px 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:linear-gradient(
+    135deg,
+    #FFFFFF,
+    #E9D9FF,
+    #D9F4FF);
+}
+
+
+.hero-text{
+    width:50%;
+}
+
+
+.hero h1{
+    font-family:'Poppins';
+    font-size:50px;
+    color:#8b5bb8;
+}
+
+
+.hero p{
+    font-size:20px;
+    margin:20px 0;
+}
+
+
+button{
+    padding:15px 25px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    background:#F9D7E7;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+
+button:hover{
+    transform:scale(1.05);
+}
+
+
+/* MASCOTA */
+
+.ofi{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:#FFF7D6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:90px;
+    box-shadow:0 10px 25px #ddd;
+}
+
+
+/* SECCIONES */
+
+
+section{
+    padding:60px 8%;
+}
+
+
+.title{
+    text-align:center;
+    font-family:'Poppins';
+    color:#9b6bc9;
+    font-size:35px;
+    margin-bottom:30px;
+}
+
+
+/* TARJETAS */
+
+
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+
+.card{
+    width:260px;
+    padding:30px;
+    border-radius:25px;
+    background:white;
+    box-shadow:0 5px 20px #ddd;
+    text-align:center;
+    transition:.3s;
+}
+
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+
+.card h3{
+    color:#9b6bc9;
+}
+
+
+/* FRASE */
+
+.frase{
+    background:#DDF7E5;
+    border-radius:30px;
+    text-align:center;
+    padding:40px;
+    font-family:'Quicksand';
+    font-size:25px;
+}
+
+
+
+/* CONTACTO */
+
+
+.contacto{
+    background:#FFF7D6;
+    border-radius:30px;
+}
+
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border-radius:15px;
+    border:1px solid #ddd;
+}
+
+
+/* FOOTER */
+
+
+footer{
+    background:#E9D9FF;
+    text-align:center;
+    padding:25px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:800px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+}
+
+nav{
+    display:none;
+}
+
+.hero h1{
+    font-size:38px;
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+🌸 OfiLand
+</div>
+
+
+<nav>
+
+<a href="#">Inicio</a>
+<a href="#">Cursos</a>
+<a href="#">IA</a>
+<a href="#">Recursos</a>
+<a href="#">Contacto</a>
+
+</nav>
+
+
+</header>
+
+
+
+<section class="hero">
+
+
+<div class="hero-text">
+
+<h1>
+Bienvenido a OfiLand 🌸
+</h1>
+
+
+<p>
+Aprende herramientas digitales paso a paso con una experiencia amigable,
+organizada y diseñada para ayudarte a crecer.
+</p>
+
+
+<button>
+🌸 Comenzar
+</button>
+
+
+<button>
+📚 Explorar cursos
+</button>
+
+
+</div>
+
+
+
+<div class="ofi">
+
+🐰💻
+
+</div>
+
+
+</section>
+
+
+
+
+<section>
+
+
+<h2 class="title">
+📚 Aprende tecnología
+</h2>
+
+
+<div class="cards">
+
+
+<div class="card">
+
+<h3>Microsoft</h3>
+
+<p>
+Word, Excel, PowerPoint,
+Outlook, OneDrive,
+OneNote y Teams.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🤖 Inteligencia Artificial</h3>
+
+<p>
+ChatGPT, Copilot,
+Gemini, Claude,
+Canva IA y más.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>🌐 Internet</h3>
+
+<p>
+Navegadores,
+seguridad,
+privacidad y nube.
+</p>
+
+</div>
+
+
+
+<div class="card">
+
+<h3>📥 Recursos</h3>
+
+<p>
+Plantillas,
+guías,
+atajos y descargas.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<section>
+
+<h2 class="title">
+🌸 Frase del día
+</h2>
+
+
+<div class="frase">
+
+"Cada pequeño aprendizaje de hoy construye al profesional del mañana."
+
+<br><br>
+
+🐰 Ofi dice:
+<br>
+"Recuerda guardar tu trabajo, tu esfuerzo también merece cuidado."
+
+</div>
+
+
+</section>
+
+
+
+
+
+<section>
+
+
+<h2 class="title">
+📞 Contacto
+</h2>
+
+
+<div class="contacto">
+
+
+<input placeholder="Nombre completo">
+
+<input placeholder="Correo electrónico">
+
+<input placeholder="Teléfono">
+
+
+<textarea placeholder="Mensaje"></textarea>
+
+
+<button>
+Enviar mensaje
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+<footer>
+
+🌸 OfiLand  
+<br>
+
+Aprende, crea y crece en el mundo digital.
+
+<br><br>
+
+Lima, Perú
+
+</footer>
+
+
+
+</body>
+
+</html>
